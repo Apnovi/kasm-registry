@@ -32,8 +32,8 @@
     },
        {
       "version": "1.18.x",
-      "image": "kasmweb/vs-code:1.18",
-      "uncompressed_size_mb": 2528,
+      "image": "kasmweb/chromium:develop",
+      "uncompressed_size_mb": 2170,
       "available_tags": [
         "develop",
         "1.18.0"
